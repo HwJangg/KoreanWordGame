@@ -1,10 +1,11 @@
 {
-  "word": "목보",
-  "last": "흉오",
-  "updated": "2026-12-24 00:02",
+  "word": "전초",
+  "last": "목보",
+  "updated": "2026-12-24 01:00",
   "today_date": "2026-12-24",
   "today_words": {
-    "0": "목보"
+    "0": "목보",
+    "1": "전초"
   },
   "share_total": 13,
   "share_today": {
